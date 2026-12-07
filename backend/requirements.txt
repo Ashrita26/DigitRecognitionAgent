@@ -3,4 +3,4 @@ numpy
 matplotlib
 pillow
 flask
-flask-cors
+flask-corsgunicorn
